@@ -33,11 +33,11 @@ In the plain statements, "Mwavuli" and "we" mean the contracting company (see "T
 **Say aloud**
 
 1. We pay you on the 1st, for every room with a tenant.
-2. We take 15% of the rent. No rent, no fee.
+2. We take 10% of the rent. No rent, no fee.
 3. Leave any time with 30 days' notice.
 
 **Paragraph** Give us your building and we pay you the rent on the 1st of every month, for every room with a
-tenant, minus our 15%. If a tenant doesn't pay, we cover that first month and do the chasing, so you are not
+tenant, minus our 10%. If a tenant doesn't pay, we cover that first month and do the chasing, so you are not
 left waiting. We find tenants for your empty rooms, collect the rent, arrange trusted contractors for repairs,
 and look after electricity, water and garbage. You get one payment and one statement a month, by SMS or
 WhatsApp. We ask you before any repair above UGX 200,000. There is no sign-up fee and no letting fee. If it
@@ -48,19 +48,19 @@ isn't working, leave with 30 days' notice.
 | Item                                          | UGX       |
 |-----------------------------------------------|-----------|
 | Rent from 9 rooms with tenants                | 3,600,000 |
-| Our 15%                                       | -540,000  |
+| Our 10%                                       | -360,000  |
 | Repair: tap, plumber UGX 100,000 plus our 10% | -110,000  |
-| Paid to you on the 1st                        | 2,950,000 |
+| Paid to you on the 1st                        | 3,130,000 |
 
 The empty room earns no rent and costs no fee, and we look for a tenant. If a tenant misses March, we still pay
-you for that room on 1st March (UGX 340,000), and we start chasing on the day the tenant's rent was due. If it is
+you for that room on 1st March (UGX 360,000), and we start chasing on the day the tenant's rent was due. If it is
 still unpaid on 1st April, we pause that room until it is settled, we keep chasing, and if it goes to court you say
 YES first.
 
 **Rules for using it**
 
 - Say "we cover the first month", never "always paid". Use "guaranteed" only next to "we cover the first month".
-- Quote the figures as written. The three lines hold the only numbers a landlord needs to remember: the 1st, 15%
+- Quote the figures as written. The three lines hold the only numbers a landlord needs to remember: the 1st, 10%
   and 30 days.
 - Every claim traces to a term: BM1, BM2, BM4, BM5, BM8, BM11, BM17, P1 and P7.
 
@@ -138,7 +138,7 @@ tenant has not paid, we still pay you for that month. If the tenant has still no
 paying for that unit until the tenant has paid up or a new tenant moves in.
 
 **Example** A room rents for UGX 400,000 and the tenant does not pay in March. On 1st March you receive
-UGX 340,000 for it (the rent minus our 15%). On 1st April the rent is still unpaid, so we send nothing for that
+UGX 360,000 for it (the rent minus our 10%). On 1st April the rent is still unpaid, so we send nothing for that
 room until it is settled.
 
 **Why** A cap turns an open-ended liability into one month per unit that Mwavuli can fund and a lawyer can write,
@@ -196,20 +196,20 @@ amount for the days is rounded to the nearest UGX 1,000, a half rounding up: on 
 - Confirm whether a due date may move while the tenant owes rent, while a notice is running and while rent is paid
   ahead, since a later date could undo a due date the tenant has already missed, restart the chasing (BM5) or leave a
   notice ending on a day that is no longer the day before a due date, and how often a due date may move. Open.
-- For the accountant: how a pro rata amount is recorded and held. Who receives it, whether the 15% applies to it and
+- For the accountant: how a pro rata amount is recorded and held. Who receives it, whether the 10% applies to it and
   when it falls due are open; the owner's rule is only that the payout stays on the 1st.
 
 ### BM4 · What we charge and how you are paid
 
 *Source: Owner*
 
-**Plain statement** We take 15% of the rent. No rent, no fee. On the 1st we send you the rent of every unit with a
-tenant, minus our 15%, in one payment with one statement. Costs you have approved are taken off the same payment
+**Plain statement** We take 10% of the rent. No rent, no fee. On the 1st we send you the rent of every unit with a
+tenant, minus our 10%, in one payment with one statement. Costs you have approved are taken off the same payment
 and listed on the statement. A job never takes more than one payout: for a bigger job, you pay the balance before
-work starts. The 15% is charged on rent only: not on deposits, not on utility or garbage money and not on repair
+work starts. The 10% is charged on rent only: not on deposits, not on utility or garbage money and not on repair
 costs.
 
-**Example** A room rents for UGX 400,000. Our 15% is UGX 60,000. You receive UGX 340,000 on the 1st.
+**Example** A room rents for UGX 400,000. Our 10% is UGX 40,000. You receive UGX 360,000 on the 1st.
 
 **Why** One payment and one statement mean a landlord never has a bill to pay and can check the month at a
 glance.
@@ -217,9 +217,9 @@ glance.
 **Counsel note**
 
 - Fee base: rent only, excluding deposits, pass-through costs and the works coordination fee.
-- In a covered month (BM1) Mwavuli pays out 85% of the rent and earns its 15% only if that rent is collected
+- In a covered month (BM1) Mwavuli pays out 90% of the rent and earns its 10% only if that rent is collected
   later.
-- For the accountant: VAT on the fee, withholding tax on the fee, and whether the pitch can call 15% the final
+- For the accountant: VAT on the fee, withholding tax on the fee, and whether the pitch can call 10% the final
   price.
 - A job never takes more than one payout, so the 1st payout stays whole and Mwavuli does not lend. Confirm how the
   landlord pays the balance (to the contractor or to Mwavuli) and how it is recorded.
@@ -266,15 +266,15 @@ are paid at cost: from the tenant's deposit first, then by you. The month we cov
 tenant pays what is owed, the oldest month is paid first, so the month we covered is repaid before later months
 reach you.
 
-**Example** A room rents for UGX 400,000, due on the 5th. On 1st March we pay you UGX 340,000 for it. The tenant
+**Example** A room rents for UGX 400,000, due on the 5th. On 1st March we pay you UGX 360,000 for it. The tenant
 has not paid by 5th March, so we start chasing that day. On 1st April it is still unpaid: we send nothing for that
-room. On 20th April the tenant pays UGX 400,000. It repays March, so we keep it (UGX 340,000 we advanced and
-UGX 60,000 fee). April is still owed, so we still send nothing on 1st May. When April is paid, we send you
-UGX 340,000 of it.
+room. On 20th April the tenant pays UGX 400,000. It repays March, so we keep it (UGX 360,000 we advanced and
+UGX 40,000 fee). April is still owed, so we still send nothing on 1st May. When April is paid, we send you
+UGX 360,000 of it.
 
 **Why** The landlord gets real help when a tenant stops paying. Chasing from the day a due date is missed gives
 the tenant the earliest chance to pay, and Mwavuli the most time to collect before the cover stops on the next
-1st. Mwavuli's own time is part of the 15%, and its loss on one room stops at one month's net rent. The landlord
+1st. Mwavuli's own time is part of the 10%, and its loss on one room stops at one month's net rent. The landlord
 carries the outside legal costs because the claim is the landlord's and the landlord decides whether to go to
 court.
 
@@ -331,8 +331,8 @@ deposits stay where they are so a landlord can join without handing over money.
 **Plain statement** We pay your rent from an account we keep for rent payouts and use for nothing else. We take on
 a building only when that account can cover its payouts, so the promise to pay you on the 1st can be kept.
 
-**Example** A building of 10 rooms at UGX 400,000 has a net payout of UGX 3,400,000 a month. Before we accept it,
-the account must hold two months of that, UGX 6,800,000, on top of what is already set aside for the buildings we
+**Example** A building of 10 rooms at UGX 400,000 has a net payout of UGX 3,600,000 a month. Before we accept it,
+the account must hold two months of that, UGX 7,200,000, on top of what is already set aside for the buildings we
 manage: one month for the payout and one for a covered month that is still unrecovered.
 
 **Why** The promise to pay on the 1st rests on the money being there. A separate account makes the claim true and
@@ -419,7 +419,7 @@ Mwavuli decline a building it cannot fund.
 
 - Commercial tenancies run longer and carry different terms. Prepare a commercial tenancy form to sit under the
   same landlord agreement.
-- VAT on commercial rent and withholding tax on rent: confirm who files, and that the 15% is worked out on rent
+- VAT on commercial rent and withholding tax on rent: confirm who files, and that the 10% is worked out on rent
   excluding VAT.
 - Rent currency: confirm whether rent may be quoted in US dollars and how the guarantee and the payout work if so.
 
@@ -428,17 +428,17 @@ Mwavuli decline a building it cannot fund.
 *Source: Owner*
 
 **Plain statement** Every unit we take on gets the same terms, whatever its rent, shops and offices included: we
-take 15% of its rent, we cover its first missed month, and we pay you on the 1st.
+take 10% of its rent, we cover its first missed month, and we pay you on the 1st.
 
 **Example** A shop rents for UGX 3,000,000 and the tenant does not pay in March. On 1st March you receive
-UGX 2,550,000 (the rent minus our 15%), and we collect March from the tenant.
+UGX 2,700,000 (the rent minus our 10%), and we collect March from the tenant.
 
 **Why** One set of terms is the simplest pitch and one agreement to explain.
 
 **Counsel note**
 
-- One large unit that does not pay costs Mwavuli its whole net rent for the covered month: UGX 2,550,000 for a
-  shop that rents at UGX 3,000,000. That is as much as the fees from about 40 rooms at UGX 400,000.
+- One large unit that does not pay costs Mwavuli its whole net rent for the covered month: UGX 2,700,000 for a
+  shop that rents at UGX 3,000,000. That is as much as the fees from about 68 rooms at UGX 400,000.
 - The payout account has to cover the largest units (BM17). P9 lets Mwavuli decline a unit it cannot fund.
 
 ## Signing
@@ -483,7 +483,7 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
 - **P2 "Occupied".** A tenant living in the unit under our tenancy form, with the rent and deposit written
   down. The first-month cover starts on the first 1st after that.
 - **P3 Existing tenants.** Each moves onto our form after a visit. Rent owed before sign-up is not covered; we
-  collect it for the same 15%.
+  collect it for the same 10%.
 - **P4 Inspection.** We walk the building with the landlord first and take photos. Unsafe items must be fixed
   within 30 days, before we start. We may decline a building that stays unsafe.
 - **P5 Landlord duties.** Tell tenants to pay only us, and pass on any rent paid to you the same day. No side
@@ -491,27 +491,27 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
   rates stay yours. Tell us the truth about ownership, debts and disputes.
 - **P6 Saying YES.** A reply by SMS or WhatsApp, or a recorded call confirmed by text. Urgent safety repairs up
   to UGX 500,000 go ahead first, and we tell you the same day.
-- **P7 Fees.** Only the 15% on rent and the coordination fee on repair quotes. No sign-up, letting or yearly
+- **P7 Fees.** Only the 10% on rent and the coordination fee on repair quotes. No sign-up, letting or yearly
   fee, and none charged to tenants. Late fees written in the tenancy form go to Mwavuli.
 - **P8 On exit.** A final statement and payment within 14 days of the end date. It pays the rent we collected
-  and haven't paid out, plus prepaid rent for rent months that start after the end date, in full with no 15%, except
+  and haven't paid out, plus prepaid rent for rent months that start after the end date, in full with no 10%, except
   rent that goes back to a tenant whose tenancy has ended (P15), less costs you approved and any covered month a
   tenant still owes us. Tenant files go to the landlord. A deposit we hold goes to the landlord after any rent the
   tenant still owes is taken from it, and tenants are told.
 - **P9 Right to decline.** We may decline a building or unit we cannot fund, or that fails the ownership
   check or the inspection. Once we accept it, the promise applies.
-- **P10 VAT on commercial rent.** VAT a tenant pays on rent is not part of the rent for the 15%. We pass it
+- **P10 VAT on commercial rent.** VAT a tenant pays on rent is not part of the rent for the 10%. We pass it
   to the landlord in the same payment and show it on the statement. Filing it is the landlord's job.
 - **P11 Privacy.** Landlord and tenant details are used only to manage the building and are not sold or
   shared otherwise.
 - **P12 Disagreements.** We talk first, then a mediator we both accept, and only then the courts of Uganda.
 - **P13 Prepaid rent.** Held in a separate account, like deposits, and paid out month by month on the 1st, minus
-  15%, as P16 says. If a tenant leaves, the rent held for rent months that start after the tenancy ends goes back to
+  10%, as P16 says. If a tenant leaves, the rent held for rent months that start after the tenancy ends goes back to
   the tenant as P15 says, with no fee on them. At exit, each tenant gets a note, "rent paid up to [date]", and the
   landlord honors it.
 - **P14 Part months.** A rent month runs from one due date of a tenancy to the next. For part months, every month
   counts as 30 days, so each day is one-thirtieth of the monthly rent. A new tenant pays for the days from move-in to
-  the first due date when moving in, and we pay that rent to the landlord, minus our 15%, on the first payout after
+  the first due date when moving in, and we pay that rent to the landlord, minus our 10%, on the first payout after
   move-in. A tenant whose due date moves pays for the days counted forward from the old due date to the new one. In
   each case the amount for the days is rounded to the nearest UGX 1,000, a half rounding up. A rent month that has
   started is paid in full: a tenant who leaves part-way through it gets none of it back.
@@ -532,7 +532,7 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
   Mwavuli is an accountable person under the Anti-Money Laundering Act, with customer checks and records to
   match.
 - P2, P3: write "occupied" in the agreement and the schedule in the same words. Old arrears Mwavuli collects
-  carry the same 15%; confirm the wording.
+  carry the same 10%; confirm the wording.
 - P4: define "unsafe" as a short list (roof, wiring, water, stairs) and keep the signed inspection report.
 - P5: breach of a landlord duty lets Mwavuli end the agreement at once (BM8). Confirm the landlord's tax duties
   with the accountant, and the rules on cutting services and lock-outs.
@@ -552,7 +552,7 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
 - P14: confirm that keeping the rent of a rent month that has started, when a tenant leaves part-way through it, is
   allowed under the Landlord and Tenant Act 2022. A tenant's notice ends the tenancy on the day before a due date
   (P15), so no part month is left at the end of a notice.
-- P14, for the accountant: the part month a new tenant pays at move-in is rent, so the 15% applies (BM4). Confirm how
+- P14, for the accountant: the part month a new tenant pays at move-in is rent, so the 10% applies (BM4). Confirm how
   it is recorded and held until the first payout.
 - P15: confirm that a notice of 30 days, ending the tenancy on the day before a due date, is allowed under the
   Landlord and Tenant Act 2022, so a tenant leaves 30 to 60 days after giving it, and how notice is given and from
@@ -561,7 +561,7 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
   for it (BM6), and whether it stops when a new tenant moves in sooner.
 - P15: confirm that what a tenant owes may be taken from rent paid ahead, after the deposit, while that rent is held
   in trust (P13), and the 14 days to repay the rest.
-- P15, for the accountant: rent owed for the notice period is rent, so BM4 and BM5 point to the 15% and the
+- P15, for the accountant: rent owed for the notice period is rent, so BM4 and BM5 point to the 10% and the
   oldest-month-first order. Confirm that, and how it is recorded and paid to the landlord when the unit is empty.
 - P16, for the accountant: a payout pays a rent month before the tenant's due date, so Mwavuli carries the days
   between (the float, BM17). The tenant's notice, or the day we learn the tenant has gone, is always known before the
@@ -575,7 +575,7 @@ for a tenant's notice, and counting the 30 days from the day we learn the tenant
 
 | Number                      | Value                                                    |
 |-----------------------------|----------------------------------------------------------|
-| Management fee              | 15% of rent                                              |
+| Management fee              | 10% of rent                                              |
 | Guarantee cap               | 1 month of rent per unit                                 |
 | Notice to end the agreement | 30 days, either side                                     |
 | Latest payout day           | the 3rd of the month                                     |
@@ -611,7 +611,7 @@ Each term's counsel note lists what to confirm. Start with these:
 - **Payouts and rent months:** the payout runs up to a month ahead of the tenant's rent, so Mwavuli carries a float,
   and a rent month that starts after a tenancy ends is not paid (P16, BM17).
 - **Agency and works:** agent, not builder; disclosure of the coordination fee; re-billing utilities (BM2).
-- **Tax:** VAT and withholding tax on the 15% and on commercial rent, and the landlord's own duties (BM4, BM9, P5,
+- **Tax:** VAT and withholding tax on the 10% and on commercial rent, and the landlord's own duties (BM4, BM9, P5,
   P10).
 - **Data and disputes:** the Data Protection and Privacy Act, governing law, mediation and the courts (P11, P12).
 - **Details to supply for the agreements:** the VAT status and the signatory (see "The company").
@@ -633,7 +633,7 @@ Not yet settled:
 - How the brand name Mwavuli Property Management relates to the registered name (see "The company").
 - When the written notice goes out once a tenant has missed a due date: with the pause on the next 1st, or at the end
   of the visits (BM5).
-- For a due-date move: who receives the pro rata amount, whether our 15% applies to it as to the move-in part month,
+- For a due-date move: who receives the pro rata amount, whether our 10% applies to it as to the move-in part month,
   and when it falls due (BM20, P14).
 - Limits on moving a due date: whether it may move while the tenant owes rent, while a notice is running and while
   rent is paid ahead, how often it may move, from when the new date applies, and what the updated tenancy form must

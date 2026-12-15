@@ -8,10 +8,12 @@ node business/agreements/pdf-build/build.mjs landlord-agreement   # one document
 ```
 
 - **The PDFs are committed.** Rebuild them whenever a document changes.
+- **Version:** every PDF carries, in the footer of each page, the time it was built in epoch seconds
+  (`Version 1797000000`). Documents built in one run share it. The number is the only version a document has.
 - **Needs:** `pandoc` on the PATH, and Playwright with Chromium (`npm install playwright`, or point `PLAYWRIGHT_DIR` at
   an existing install).
 - **What it prints:** everything above each file's "Drafting notes" heading, except the first paragraph after the title,
-  which is drafting meta. The footer gives the document's name and the page number.
+  which is drafting meta. The footer gives the document's name, its version and the page number.
 - **How fields print:** `[ ]` becomes a checkbox, and `[name]` becomes a blank line. The name says what goes on the line
   and does not print, so the words before each blank label it. Put the real value in the markdown (for example the
   phone number) and rebuild.

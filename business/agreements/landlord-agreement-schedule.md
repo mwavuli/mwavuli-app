@@ -1,6 +1,6 @@
 # Schedule to the landlord agreement: the full terms
 
-Version 1.1. Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end are not
+Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end are not
 part of the schedule and are removed before use.
 
 This schedule goes with the [landlord agreement](landlord-agreement.md) between Mwavuli Holdings Ltd and the
@@ -21,7 +21,7 @@ landlord named below. It says the same things as the agreement, in numbered para
   written down.
 - **1.4** "Rent" is the monthly rent a tenant owes for a unit. It does not include a deposit, money for
   electricity, water or garbage, VAT, a late fee, costs we pass through, or our coordination fee.
-- **1.5** "Our fee" is 15% of the rent. "Net rent" is the rent minus our fee.
+- **1.5** "Our fee" is 10% of the rent. "Net rent" is the rent minus our fee.
 - **1.6** The "payout date" is the 1st of each month.
 - **1.7** The "due date" of a tenancy is the day of the month on which the tenant's rent is due, as written in
   the tenancy form. We may move it during the tenancy, as set out in S3.
@@ -179,7 +179,7 @@ Not part of the schedule. Remove before use.
 | S1     | BM1, BM4, P2, P14, P15, BM20 | Definitions match the agreement; due date; rent month; move-out visit        |
 | S2     | BM4, P7, P14, P16            | Fee base; pass-throughs; no other fees; move-in part month; payout ahead     |
 | S3     | BM1, BM5, BM20               | Cap per unit, its reset; assignment; due-date trigger; later months' timing  |
-| S3.6   | BM20, P14                    | Notice, not agreement; authority; limits; recipient, 15%, due date (open)    |
+| S3.6   | BM20, P14                    | Notice, not agreement; authority; limits; recipient, 10%, due date (open)    |
 | S3.7   | P15                          | Notice ends the day before a due date; rent in place of notice, no penalty   |
 | S4     | BM5                          | Eviction steps; costs; who sues for a covered month; when notice goes out    |
 | S5     | BM6, P13 to P15              | Held in trust; refunds after what is owed; none for a started month          |

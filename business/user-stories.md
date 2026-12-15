@@ -60,9 +60,9 @@ Uganda shapes every story:
 ## Use cases
 
 - **A tenant misses March.** The due date passes unpaid, so the room has its covered month and the chasing starts:
-  reminder, call, visit, then a written notice (when it goes out is open) → the landlord keeps the UGX 340,000 paid
+  reminder, call, visit, then a written notice (when it goes out is open) → the landlord keeps the UGX 360,000 paid
   on 1st March → still unpaid on 1st April: the room's payout pauses → the tenant pays UGX 400,000 on 20th April,
-  which repays March → April is still owed, nothing on 1st May → April is paid and the landlord gets UGX 340,000.
+  which repays March → April is still owed, nothing on 1st May → April is paid and the landlord gets UGX 360,000.
   [BM1, BM5, BM20]
 - **A roof leaks.** Tenant reports with photos → Support triages it → Officer gets a UGX 600,000 quote plus a UGX 60,000
   fee → above the approval limit and the emergency amount, so the landlord is asked first and replies YES → the
@@ -73,7 +73,7 @@ Uganda shapes every story:
   moved onto the form → first payout on the next 1st. [BM7, P4, BM17, BM11, P3]
 - **A new tenant takes a room.** Viewing → form explained and signed → deposit, the days up to the first due date and
   any rent ahead paid to Mwavuli by mobile money → unit occupied, landlord told → the part month reaches the landlord,
-  less 15%, on the first payout after move-in, and cover starts on the first 1st after the unit is occupied.
+  less 10%, on the first payout after move-in, and cover starts on the first 1st after the unit is occupied.
   [BM6, P2, P13, P14]
 - **A payout does not arrive.** Finance is alerted at the end of the 2nd → still unpaid at the end of the 3rd → the
   landlord tells Mwavuli in writing and the agreement ends that day, with no fee → final statement and payment within
@@ -91,7 +91,7 @@ Uganda shapes every story:
 
 ### 1. Find us and enquire
 
-- **Landlord:** reads the offer in three lines (the 1st, 15%, 30 days' notice) and a worked statement, in English now
+- **Landlord:** reads the offer in three lines (the 1st, 10%, 30 days' notice) and a worked statement, in English now
   and Luganda once translated. [launch · BM18, open: Luganda text]
 - **Landlord:** opens WhatsApp or a call from the site with area and number of units prefilled; the chat becomes a
   lead. [next · proposed]
@@ -145,7 +145,7 @@ Uganda shapes every story:
   and who holds it, part month paid, months paid ahead, rent paid ahead, rent owed from before sign-up, the late fee and
   the notice the landlord gives, if the form states them. [launch · form table, form 10, open: tenant without a NIN,
   open: late fee, open: notice the landlord gives a tenant, open: due dates 29 to 31]
-- **Officer:** keeps rent owed from before sign-up apart; it is not covered, and Mwavuli collects it for the same 15%.
+- **Officer:** keeps rent owed from before sign-up apart; it is not covered, and Mwavuli collects it for the same 10%.
   [launch · P3, open: order of repayment]
 - **Landlord:** reads on the statement which units are on the form and which are waiting; only occupied units on the
   form are paid on the 1st. [launch · P2, open: rent in the gap]
@@ -210,7 +210,7 @@ Uganda shapes every story:
 ### 6. Pay the landlord on the 1st
 
 - **Finance:** sees each landlord's payout worked out before the 1st: net rent of every occupied unit for the rent month
-  that starts that month, a new tenant's part month less the 15%, less approved costs, plus VAT passed on.
+  that starts that month, a new tenant's part month less the 10%, less approved costs, plus VAT passed on.
   [launch · BM4, S2, P14, P16, open: rent owed for a missing notice]
 - **Finance:** pays each payout for the rent month that starts that month, so the landlord is paid before a tenant's due
   date, and skips a rent month that starts after a tenancy has ended. [launch · P16, S2.8]
@@ -247,7 +247,7 @@ Uganda shapes every story:
   received the notice. [launch · BM5, form 5, open: Luganda text]
 - **Officer:** records a promise to pay and is alerted when it is missed. [next · proposed]
 - **Tenant:** pays arrears and every payment goes to the oldest month first: the covered month repays Mwavuli, later
-  months go to the landlord less 15%. The landlord reads in plain words where it went.
+  months go to the landlord less 10%. The landlord reads in plain words where it went.
   [launch · BM5, S3.5, open: order of repayment, open: rent collected after a covered month]
 - **Officer:** prepares a court step and asks the landlord for YES with the likely costs; the case is in the landlord's
   name. [launch · BM5, S4.2, open: who brings a case for a covered month, open: tenancy law]
@@ -295,7 +295,7 @@ Uganda shapes every story:
 - **Finance:** records each electricity, water and garbage bill at cost, with no markup, and allocates it to units by
   reading or agreed share, with the working shown. [launch · BM2, open: who pays the providers]
 - **Tenant:** sees their share, the reading used and the bill, and can query it. [next · form 7]
-- **Landlord:** reads utility and garbage money at cost on the statement, apart from rent and outside the 15%.
+- **Landlord:** reads utility and garbage money at cost on the statement, apart from rent and outside the 10%.
   [launch · BM4, open: who pays the providers]
 - **Officer:** schedules garbage collection for the building and records that it happened. [next · BM18]
 
@@ -305,7 +305,7 @@ Uganda shapes every story:
   own, with a register by tenant, unit, amount and holder. [launch · BM6, P13, BM17, open: license]
 - **Tenant:** is told their deposit and who holds it. [launch · form 3]
 - **Tenant:** gets any deduction from the deposit with its reason. [launch · proposed]
-- **Finance:** pays prepaid rent to the landlord on the 1st, less 15%, for the rent month that starts that month (P16);
+- **Finance:** pays prepaid rent to the landlord on the 1st, less 10%, for the rent month that starts that month (P16);
   what has not been paid out stays held. [launch · P13, P16, S5.3]
 - **Officer:** itemizes each deduction from a deposit (unpaid rent, damage, legal costs) with evidence; Finance approves
   it. [launch · BM6, proposed, open: tenancy law]
@@ -368,7 +368,7 @@ Uganda shapes every story:
   holds the totals and the detail follows on request. [launch · BM4, P1, open: Luganda text]
 - **Landlord:** opens a link in the statement message to see each line's detail on a web page, with no app or login.
   [next · proposed]
-- **Landlord:** reads rent from occupied units, the 15% fee, repairs with the 10% fee, VAT passed on, covered months
+- **Landlord:** reads rent from occupied units, the 10% fee, repairs with the 10% fee, VAT passed on, covered months
   repaid and the amount paid, with each unit's tenant, rent and status. [launch · BM18]
 - **Landlord:** asks for the statement read aloud, by an officer's call or a voice note in Luganda or English.
   [next · proposed]
@@ -412,10 +412,10 @@ Uganda shapes every story:
 
 ### 15. Shops and offices
 
-- **Landlord:** gets the same terms on a shop or office as on a room: 15%, first missed month covered, the 1st.
+- **Landlord:** gets the same terms on a shop or office as on a room: 10%, first missed month covered, the 1st.
   [launch · BM10]
 - **Manager:** sees a large unit's covered-month exposure before accepting it; one shop can cost as much as the fees of
-  about 40 rooms. [launch · BM10]
+  about 68 rooms. [launch · BM10]
 - **Landlord:** reads VAT a tenant pays on rent as passed on in the same payment and shown on the statement; filing is
   theirs. [launch · P10]
 - **Business tenant:** gets a receipt that splits rent and VAT, by email or paper.
@@ -458,8 +458,8 @@ Uganda shapes every story:
 - No unit is paid on the 1st unless it is occupied on the form with rent and deposit written down. [P2]
 - One covered month per unit, never two. A unit whose covered month is unpaid on the next 1st is not paid until its
   arrears clear or a new tenant moves in. [BM1, S3.2, open: cover for a new tenant in a paused unit]
-- Mwavuli earns its 15% on a covered month only when that rent is collected. [S3.4]
-- The 15% applies to rent only, not to deposits, utilities, repairs, VAT or late fees. [BM4, S1.4]
+- Mwavuli earns its 10% on a covered month only when that rent is collected. [S3.4]
+- The 10% applies to rent only, not to deposits, utilities, repairs, VAT or late fees. [BM4, S1.4]
 - No work above the approval limit without YES, except urgent safety up to the emergency amount.
   [BM2, P6, open: emergency amount and the 10%]
 - No job takes more than one payout; the balance is paid first. [BM4, S2.3, open: urgent repair above one payout]
@@ -504,7 +504,7 @@ documents. Stage numbers are in brackets.
   missed due date or restart the chasing (5).
 - Whether Mwavuli may move a due date on 30 days' notice without the tenant's agreement, and without telling the
   landlord (5).
-- Who receives the pro rata amount for a due-date move, whether the 15% applies as it does to a move-in part month,
+- Who receives the pro rata amount for a due-date move, whether the 10% applies as it does to a move-in part month,
   and when it falls due (5).
 - Tenancy law under the Landlord and Tenant Act 2022: the late fee, eviction steps, deposit rules, keeping the rent of a
   month that has started, a 30-day notice that ends on a due date, rent owed when no notice is given, and the limits it
@@ -523,7 +523,7 @@ documents. Stage numbers are in brackets.
   approved it (11).
 - The visit after a tenant leaves: how soon Mwavuli makes it, and the latest day for the refund of rent paid ahead if no
   visit happens (11).
-- How rent owed for a missing notice is recorded and paid to the landlord when the unit is empty, and whether the 15%
+- How rent owed for a missing notice is recorded and paid to the landlord when the unit is empty, and whether the 10%
   applies to it; how a skipped payout is recorded; and how the move-in part month is held until the first payout
   (6, 11).
 - When the landlord holds the deposit (an existing tenant): who recovers the rent a tenant owes at an exit, from rent

@@ -26,6 +26,12 @@ icons from `brand/logo/` and `brand/icons/`, imported as `@mwavuli/brand`. The t
 resets Tailwind's default palette, so an off-brand utility such as `bg-blue-500`
 generates nothing. Deviations follow `brand/09-governance.md`.
 
+## Generated PDFs
+
+Every PDF this repository generates is stamped, on each page, with its version: the time it was built in epoch
+seconds. The generator writes it, so a version is never typed by hand, and a document's source carries no version of
+its own. `business/agreements/pdf-build/build.mjs` is the example to follow.
+
 ## Workspace
 
 An Nx and pnpm monorepo: `api/`, `site/`, `web/`, `mobile/`, `infra/` and the shared

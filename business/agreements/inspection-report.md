@@ -1,6 +1,6 @@
 # Inspection report
 
-Version 1.0. Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
+Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
 which term each part takes from.
 
 We fill this in when we walk the building with the landlord, before we start. We keep it, and the landlord gets
