@@ -57,7 +57,7 @@
   line-height: 0.8;
   letter-spacing: -0.05em;
 }
-/* Figures with a currency or a unit, smaller than the numeral so "UGX 2,950,000" fits a phone. */
+/* Figures with a currency or a unit, smaller than the numeral so "UGX 3,130,000" fits a phone. */
 .t-figure {
   font-size: clamp(2.5rem, 8vw, 6rem);
   font-weight: 800;

@@ -153,7 +153,7 @@ from the model or the tenancy form:
 - New labels: "How we start.", "Your papers.", "What we ask of you.", "10% on repair quotes.", "Utilities at cost." and
   "Read next", with one-line summaries of the Owners and Tenants pages.
 - Owners: the ledger shows BM18's statement with a "UGX" prefix and a true minus; "It is charged on rent only…" is BM4
-  with "The 15%" as "It"; "There is no sign-up fee, no letting fee and no yearly fee." joins BM18 and P7; the
+  with "The 10%" as "It"; "There is no sign-up fee, no letting fee and no yearly fee." joins BM18 and P7; the
   chasing and court rows combine BM18's example with BM5.
 - Tenants: the headline "Great spaces, happy tenants." is the People-Centric pillar (F2), backed by the repair line;
   "Your rent is due on the day written in your tenancy form, each month, unless we move your due date." and "Any late
@@ -164,4 +164,4 @@ from the model or the tenancy form:
   the owner has not approved: the notice channel (phone, SMS or WhatsApp, confirmed by message), and counting the 30
   days from the day we learn a tenant has gone.
 - Businesses: the headline "Shops and offices. Same terms." compresses BM9 and BM10 (the hero's last two lines must
-  stay short, or they run under the card); "That is the rent minus our 15%…" is BM10's example reworded.
+  stay short, or they run under the card); "That is the rent minus our 10%…" is BM10's example reworded.

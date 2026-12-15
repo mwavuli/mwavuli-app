@@ -1,6 +1,6 @@
 # Landlord agreement
 
-Version 1.1. Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
+Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
 which term each clause takes from, are not part of the agreement and are removed before use.
 
 An officer hands you this agreement and sits down with you to explain it, in your language. That is all that is
@@ -41,7 +41,7 @@ sign-up fee and no letting fee.
 
 We manage homes and business premises in Kampala and its surroundings: rooms, flats, small blocks, shops and
 offices, with no minimum number of units. Every unit we take on gets the same terms, whatever its rent: we take
-15% of its rent, we cover its first missed month, and we pay you on the 1st. Your units are listed in Annex 1.
+10% of its rent, we cover its first missed month, and we pay you on the 1st. Your units are listed in Annex 1.
 
 ### 4. Showing us you own it
 
@@ -62,9 +62,9 @@ report](inspection-report.md).
 
 A unit is occupied when a tenant lives in it under our [tenancy form](tenancy-form.md), with the rent and
 deposit written down. The first-month cover starts on the first 1st after that. A new tenant also pays, at move-in,
-for the days from move-in to the first due date, and we pay you that rent, minus our 15%, with your first payout
+for the days from move-in to the first due date, and we pay you that rent, minus our 10%, with your first payout
 after move-in. Tenants already in your building move onto our form after a visit. Rent owed from before you sign up
-is not covered; we collect it for the same 15%.
+is not covered; we collect it for the same 10%.
 
 A tenant's rent month runs from one due date to the next. A tenant on our form leaves by giving us 30 days' notice.
 The tenancy ends on the day before a due date, at least 30 days after we get the notice, so the last rent month is
@@ -79,8 +79,8 @@ tenant pays up or a new tenant moves in. Each tenant's rent is due on a day set 
 always pay you on the 1st. Each payout pays the rent month that starts that month, and we do not pay a rent month
 that starts after a tenancy has ended.
 
-For example: a room rents for UGX 400,000 and the tenant does not pay in March. On 1st March you get UGX 340,000
-for it (the rent minus our 15%). On 1st April it is still unpaid, so we send nothing for that room until it is
+For example: a room rents for UGX 400,000 and the tenant does not pay in March. On 1st March you get UGX 360,000
+for it (the rent minus our 10%). On 1st April it is still unpaid, so we send nothing for that room until it is
 settled.
 
 To keep our field work well organized, we may move a tenant's due date during the tenancy. We give the tenant
@@ -99,12 +99,12 @@ WhatsApp, in your chosen language, with paper on request.
 
 ### 9. What we charge and how you are paid
 
-We take 15% of the rent. No rent, no fee. On the 1st we send you the rent of every unit with a tenant, minus our
-15%, in one payment with one statement. Costs you have approved come off the same payment and are listed on the
+We take 10% of the rent. No rent, no fee. On the 1st we send you the rent of every unit with a tenant, minus our
+10%, in one payment with one statement. Costs you have approved come off the same payment and are listed on the
 statement. A job never takes more than one payout: for a bigger job, you pay the balance before work starts. The
-15% is charged on rent only, not on deposits, utility or garbage money, or repair costs.
+10% is charged on rent only, not on deposits, utility or garbage money, or repair costs.
 
-For example: a room rents for UGX 400,000. Our 15% is UGX 60,000, so you get UGX 340,000 on the 1st.
+For example: a room rents for UGX 400,000. Our 10% is UGX 40,000, so you get UGX 360,000 on the 1st.
 
 ### 10. Repairs and building work
 
@@ -126,9 +126,9 @@ lock a tenant out, and our time costs you nothing extra. A lawyer, the court and
 the tenant's deposit first and then by you. The month we covered is ours to collect. When a tenant pays what is
 owed, the oldest month is paid first, so the month we covered is repaid before later months reach you.
 
-For example: a room rents for UGX 400,000, due on the 5th, and the tenant misses 5th March. We pay you UGX 340,000
+For example: a room rents for UGX 400,000, due on the 5th, and the tenant misses 5th March. We pay you UGX 360,000
 on 1st March, start chasing on 5th March, and send nothing for that room on 1st April. If the tenant then pays
-UGX 400,000, it repays March to us, so April is still owed. When April is paid, we send you UGX 340,000 of it.
+UGX 400,000, it repays March to us, so April is still owed. When April is paid, we send you UGX 360,000 of it.
 
 ### 12. Deposits
 
@@ -143,13 +143,13 @@ UGX 350,000 goes back to the tenant.
 ### 13. Prepaid rent
 
 Rent a tenant pays ahead is held in a separate account, like deposits, and paid out month by month on the 1st,
-minus 15%. When a tenant leaves, the rent held for rent months that start after the tenancy ends goes back to the
+minus 10%. When a tenant leaves, the rent held for rent months that start after the tenancy ends goes back to the
 tenant, with no fee on it, within 14 days of our visit to the unit. If we hold the deposit, we first take what the
 tenant still owes from there, and then from this rent. A rent month that has started is not refunded.
 
 ### 14. VAT on commercial rent
 
-VAT a tenant pays on rent is not part of the rent for the 15%. We pass it to you in the same payment and show it
+VAT a tenant pays on rent is not part of the rent for the 10%. We pass it to you in the same payment and show it
 on the statement. Filing it is your job.
 
 ### 15. Your duties
@@ -169,7 +169,7 @@ yourself, interfere with tenants, or refuse a repair that is urgent for safety.
 
 When the agreement ends, we send you a final statement and pay you within 14 days of the end date: the rent we
 collected and have not paid out, plus prepaid rent for rent months that start after the end date, in full with no
-15%, except rent that goes back to a tenant whose tenancy has ended, less costs you approved and any covered month a
+10%, except rent that goes back to a tenant whose tenancy has ended, less costs you approved and any covered month a
 tenant still owes us. Tenant files go to you. A deposit we hold goes to you after any rent the tenant still owes is
 taken from it, and tenants are told. Each tenant gets a note saying the date their rent is paid up to, and you
 honor it.
@@ -192,7 +192,7 @@ give your thumbprint, in front of a witness you choose. You keep a copy.
 
 | What                        | Figure                                            |
 |-----------------------------|---------------------------------------------------|
-| Our fee                     | 15% of rent                                       |
+| Our fee                     | 10% of rent                                       |
 | First-month cover           | 1 month of rent per unit                          |
 | Notice to end the agreement | 30 days, either side                              |
 | Latest payout day           | the 3rd of the month                              |
@@ -283,7 +283,7 @@ Not part of the agreement. Remove before use.
 | 7                   | BM1, BM20         | Insurance or suretyship; assignment of the covered month; due-date changes |
 | 7, payout           | P16               | Payout ahead of the due date; a rent month that never starts is not paid   |
 | 8                   | P1                | Payment-service and anti-money-laundering duties                           |
-| 9                   | BM4               | VAT and withholding tax on the fee; whether 15% is final                   |
+| 9                   | BM4               | VAT and withholding tax on the fee; whether 10% is final                   |
 | 10                  | BM2, BM6, P6      | Agent, not builder; fee disclosure; SMS/WhatsApp consent; tenant damage    |
 | 11                  | BM5               | Eviction steps; costs; oldest-month-first wording; when notice goes out    |
 | 12                  | BM6               | Deposit amount, holding and return; the register                           |
@@ -322,7 +322,7 @@ The model does not settle these. The owner and counsel decide them before the ag
 - Whether the examples stay in the signed text.
 - When the written notice goes out after a tenant misses a due date: with the pause on the next 1st, or at the end
   of the visits.
-- For a due-date move: who receives the pro rata amount, whether our 15% applies to it, and when it falls due.
+- For a due-date move: who receives the pro rata amount, whether our 10% applies to it, and when it falls due.
 - Limits on moving a due date: whether it may move while the tenant owes rent, while a notice is running and while
   rent is paid ahead, how often it may move, from when the new date applies, and what the updated tenancy form must
   carry.

@@ -15,6 +15,8 @@ const root = resolve(here, '..');
 const outDir = join(root, 'pdf');
 const css = readFileSync(join(here, 'print.css'), 'utf8');
 
+// A PDF's version is the time it was built, in epoch seconds. Documents built in one run share it.
+const VERSION = Math.floor(Date.now() / 1000);
 const ORG = 'Mwavuli Holdings Ltd';
 const ADDRESS = 'P.O. Box 170886, Kampala, Uganda';
 const logo = readFileSync(join(here, 'logo-horizontal-slate.svg'), 'utf8')
@@ -111,7 +113,7 @@ function header() {
 function footer(label) {
   return `<div style="width:100%;padding:0 22mm;font-family:Montserrat,Helvetica,Arial,sans-serif;font-size:6.8pt;font-weight:500;color:#4E5255">`
     + `<div style="display:flex;justify-content:space-between;border-top:0.5pt solid #828587;padding-top:2.2mm">`
-    + `<span>${label}</span>`
+    + `<span>${label} · Version ${VERSION}</span>`
     + `<span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div></div>`;
 }
 
@@ -137,7 +139,7 @@ try {
       outline: true,
     });
     await tab.close();
-    console.log(`built ${name}.pdf`);
+    console.log(`built ${name}.pdf, version ${VERSION}`);
   }
 } finally {
   await browser.close();

@@ -38,12 +38,12 @@ is paid back, plus 1.5% a month on what you still owe. While you owe us, we do n
 misses on that rent: the debt stays and the 1.5% keeps running. If you stop using us as your agent, you pay
 back what you still owe at once.
 
-**Example** 10 rooms rent for UGX 400,000, so the net payout is UGX 3,400,000 a month.
+**Example** 10 rooms rent for UGX 400,000, so the net payout is UGX 3,600,000 a month.
 
 | Advance (UGX)        | Payouts kept | Interest (UGX) | Total repaid (UGX) | Returned (UGX) |
 |----------------------|--------------|----------------|--------------------|----------------|
-| 3 months: 10,200,000 | 4            | 316,836        | 10,516,836         | 3,083,164      |
-| 6 months: 20,400,000 | 7            | 1,142,656      | 21,542,656         | 2,257,344      |
+| 3 months: 10,800,000 | 4            | 335,474        | 11,135,474         | 3,264,526      |
+| 6 months: 21,600,000 | 7            | 1,209,871      | 22,809,871         | 2,390,129      |
 
 Returned is the part of the last payout the landlord gets back. 1.5% a month on the reducing balance is about 19.6%
 a year.

@@ -1,6 +1,6 @@
 # Tenancy form
 
-Version 1.1. Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
+Ticket SNT-27. Built from [the business model](../model.md). The drafting notes at the end say
 which term each clause takes from.
 
 The landlord and the tenant sign this form, and Mwavuli Holdings Ltd signs for the landlord.
@@ -173,7 +173,7 @@ agreement keeps.
 - The late fee, and what the Landlord and Tenant Act allows.
 - When the written notice goes out after a tenant misses a due date: with the pause on the next 1st, or at the end
   of the visits.
-- For a due-date move: who receives the amount, whether our 15% applies to it, and when it falls due.
+- For a due-date move: who receives the amount, whether our 10% applies to it, and when it falls due.
 - Limits on moving a due date: whether it may move while the tenant owes rent, while a notice is running and while
   rent is paid ahead, how often it may move, from when the new date applies, and what the updated form must carry.
 - Who brings a case for a covered month: the landlord, in the landlord's name (clause 5), or Mwavuli, in its own right

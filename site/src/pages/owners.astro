@@ -8,7 +8,7 @@ import Layout from '../layouts/Layout.astro';
 // BM18's worked example: 10 rooms at UGX 400,000, 9 with tenants. Figures as the model writes them.
 const STATEMENT = [
   { label: 'Rent from 9 rooms with tenants', amount: 'UGX 3,600,000' },
-  { label: 'Our 15%', amount: 'UGX −540,000' },
+  { label: 'Our 10%', amount: 'UGX −360,000' },
   { label: 'Repair: tap, plumber UGX 100,000 plus our 10%', amount: 'UGX −110,000' },
 ] as const;
 
@@ -16,7 +16,7 @@ const STATEMENT = [
 const MISSED_RENT = [
   {
     title: '1st March',
-    text: 'A tenant misses March. We still pay you for that room on 1st March: UGX 340,000.',
+    text: 'A tenant misses March. We still pay you for that room on 1st March: UGX 360,000.',
   },
   {
     title: 'The day the rent was due',
@@ -35,7 +35,7 @@ const MISSED_RENT = [
 // BM2, BM4 and P7: every charge there is.
 const CHARGES = [
   {
-    title: '15% of the rent.',
+    title: '10% of the rent.',
     text: 'No rent, no fee. It is charged on rent only: not on deposits, not on utility or garbage money and not on repair costs.',
   },
   {
@@ -85,7 +85,7 @@ const ASKS = [
 
 <Layout
   title="Owners"
-  description="We pay you on the 1st, for every room with a tenant. We take 15% of the rent. No rent, no fee. Leave any time with 30 days’ notice."
+  description="We pay you on the 1st, for every room with a tenant. We take 10% of the rent. No rent, no fee. Leave any time with 30 days’ notice."
   headerTone="brand"
 >
   <AudienceHero
@@ -125,7 +125,7 @@ const ASKS = [
       <div class="mx-auto max-w-page px-6 py-10 lg:px-8 lg:py-14">
         <dl>
           <dt class="font-display text-h4 text-green-100">Paid to you on the 1st</dt>
-          <dd class="t-figure mt-4 font-display text-accent">UGX 2,950,000</dd>
+          <dd class="t-figure mt-4 font-display text-accent">UGX 3,130,000</dd>
         </dl>
         <p class="mt-6 max-w-2xl text-body-lg text-green-100">
           The empty room earns no rent and costs no fee, and we look for a tenant.
